@@ -40,4 +40,3 @@ receivers:
   - to: '${DEVELOPER_RECEIVER}'
     send_resolved: true
 
-# ugvw mwmm nuxl cwso
